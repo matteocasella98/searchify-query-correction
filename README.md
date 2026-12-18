@@ -1,6 +1,6 @@
 # Searchify | Query spelling correction
 
-[View notebook](searchify.ipynb) · [Open in Colab](https://colab.research.google.com/github/malleo98/searchify-query-correction/blob/main/searchify.ipynb)
+[View notebook](searchify.ipynb) · [Open in Colab](https://colab.research.google.com/github/matteocasella98/searchify-query-correction/blob/main/searchify.ipynb)
 
 Suggest corrections for misspelled Italian business queries using a small dictionary and a Levenshtein distance implementation written in Python. No external packages or trained model are required.
 
